@@ -31,6 +31,20 @@ Everything lives in the repository root:
 The OS looks for `NAME.ZAP` in the root first, and falls back to
 `packages/NAME.ZAP`, so either layout works.
 
+## 32-bit and 64-bit
+
+The root of this repo is the **32-bit** set (`index.txt` + `*.ZAP`), which
+ZapczOS V4 installs from. Leave it as it is.
+
+The `64/` folder is the same packages built as **64-bit** code for
+ZapczOS V5 64-bit, with its own `64/index.txt`. V5 64-bit reads only `64/`.
+Both are built from the same `.zc` / `.c` sources in the root:
+
+```
+zapcc MYAPP.C          32-bit .ZAP, goes in the root
+zapcc -64 MYAPP.C      64-bit .ZAP, goes in 64/
+```
+
 ## index.txt format
 
 One package per line, `#` starts a comment:
