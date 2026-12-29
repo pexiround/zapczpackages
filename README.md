@@ -1,6 +1,6 @@
 # ZapczOS Packages
 
-The official package repository for **ZapczOS V5**.
+The official package repository for **ZapczOS**.
 
 ZapczOS downloads this index over HTTPS using its own from-scratch TLS 1.2
 stack, fetches the `.ZAP` binaries, writes them to its FAT32 partition and
