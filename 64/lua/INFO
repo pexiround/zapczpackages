@@ -1,0 +1,9 @@
+name: Lua
+version: 5.4.9
+what it is: Lua, a small and fast scripting language.
+homepage: https://www.lua.org/
+authors: R. Ierusalimschy, L. H. de Figueiredo, W. Celes (Lua.org, PUC-Rio)
+licence: MIT
+changed: no source changes. built as static 64-bit programs for ZapczOS with the posix settings, without readline. C modules can't be loaded.
+built in: musl 1.2.4 (MIT, with parts under BSD, ISC and public domain, all in the licence file), https://musl.libc.org/
+not made by us. this is a build of the official release.

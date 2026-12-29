@@ -1,0 +1,3 @@
+# ZapczOS V5 packages
+# name|version|bytes|sha256|depends|licence|description
+lua|5.4.9|313688|b0590fa099f96d6807943b2b2332fabdff2749f4a9b1a2870156eac1a8d64516||MIT|Lua, a small and fast scripting language.
